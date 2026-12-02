@@ -50,10 +50,14 @@ a model. In these cases, the App returns no estimate (see *Errors and null
 handling* below).
 
 ### Input type
-`ctmm mdl wth dt`
+`ctmm mdl wth dt`: a list with two elements, as produced by the *Fit a
+Continuous-Time Movement Model (ctmm)* App:
+
+1. `model`: a list containing the selected `ctmm` model for each animal.
+2. `data`: the tracking data (an object of type `telemetry.list`).
 
 ### Output type
-`ctmm mdl wth dt`
+`ctmm mdl wth dt`: same as input data
 
 ### Artefacts
 `speed.csv`: the estimated average speed of each animal over its tracking
