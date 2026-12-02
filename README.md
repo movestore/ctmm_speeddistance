@@ -5,8 +5,8 @@ MoveApps
 GitHub repository: https://github.com/movestore/ctmm_speeddistance
 
 ## Description
-Estimate the average speed and total distance moved for each of a set of
-tracked animals based on a fitted continuous-time movement model.
+Estimate the average speed and total distance moved for each 
+tracked animal based on a fitted continuous-time movement model.
 
 ## Documentation
 This App estimates two quantities for each animal, both with a 95% confidence
@@ -50,14 +50,10 @@ a model. In these cases, the App returns no estimate (see *Errors and null
 handling* below).
 
 ### Input type
-`ctmm model with data`: a list with two elements, as produced by the *Fit a
-Continuous-Time Movement Model (ctmm)* App:
-
-1. `model`: a list containing the selected `ctmm` model for each animal.
-2. `data`: the tracking data (an object of type `telemetry.list`).
+`ctmm mdl wth dt`
 
 ### Output type
-`ctmm model with data`: the input, unchanged.
+`ctmm mdl wth dt`
 
 ### Artefacts
 `speed.csv`: the estimated average speed of each animal over its tracking
